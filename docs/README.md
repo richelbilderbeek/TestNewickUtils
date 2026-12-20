@@ -6,5 +6,4 @@ TestNewickUtils is one of [Richèl Bilderbeek's testing tools](https://richelbil
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestNewickUtils)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
